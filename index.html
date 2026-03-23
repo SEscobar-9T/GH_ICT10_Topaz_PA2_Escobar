@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Object Oriented Programming</title>
+    <style>
+        body {
+           font-family: 'Courier New', Courier, monospace;
+           color: rgb(221, 229, 233);
+           background-color: rgb(159, 93, 22);
+        }
+
+        div {
+             font-size: 25px;
+        }
+
+        form {
+           background-color: rgb(13, 87, 137);
+           border-radius: 10px;
+           padding: 40px ;
+           margin: 0 auto;
+           width: 700px;
+           text-align: center;
+       }
+    </style>
+
+</head>
+<body>
+
+    <form>
+        <input type="text" id="input1" placeholder="Your dog's breed:">
+        <br>
+        <br>
+        <input type="number" id="input2" placeholder="Your dog's age:">
+        <br>
+        <br>
+        <input type="text" id="input3" placeholder="Your dog's name:">
+        <br>
+        <br>
+        <input type="text" id="input4" placeholder="Your name:">
+        <br>
+        <br>
+        <button type="button" py-click="info_show" value="Check Info">Click Here</button>
+        <div id="output"></div>
+    </form>
+
+    <py-script src="main.py"></py-script>
+    
+</body>
+</html>
